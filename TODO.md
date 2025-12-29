@@ -3,15 +3,15 @@
 ## Backend Development
 
 ### Google Classroom Integration
-- [x] Create database schema for Google Classroom tokens
-- [x] Implement OAuth2 authentication with Google
-- [x] Create Google Classroom API service client
-- [x] Build data sync service for courses, assignments, submissions
+- [x] Implement file upload from submissions
+- [ ] Create file download/retrieval endpoints
+- [ ] Add file type validation and virus scanning
+- [ ] Implement secure file storage with access control
 - [x] Add API endpoints for Google Classroom sync
-- [ ] Implement token refresh mechanism for expired tokens
-- [ ] Add error handling for API rate limits
-- [ ] Create background job for periodic sync
-
+- [x] Add Row Level Security (RLS) policies for all tables
+- [ ] Implement proper authorization checks in all endpoints
+- [ ] Add rate limiting to API endpoints
+- [ ] Implement CSRF protection
 ### Assignments
 - [ ] Create assignment endpoints (list, get, create, update, delete)
 - [ ] Implement assignment submission tracking
@@ -68,6 +68,37 @@
 - [ ] Add assignment creation form
 - [ ] Create submission review interface
 - [ ] Build grading interface with AI suggestions
+
+## Additions from PROPOSAL.md & PROJECT_SUMMARY.md
+
+These items were missing from the original TODO and are added for completeness.
+
+### Backend / Grading & Integrations
+ - [ ] Integrate Anthropic API for AI-powered grading
+ - [ ] Create grading endpoints (grade assignment, get grades, bulk grade)
+ - [ ] Implement feedback generation using AI
+ - [ ] Push rubric and grades back to Google Classroom via API
+ - [ ] Add plagiarism detection
+
+### OCR & File Processing
+ - [ ] Implement PDF text extraction pipeline (pdf2image / text layer)
+ - [ ] Add image OCR for PNG/JPEG submissions (Tesseract pipeline)
+ - [ ] Implement handwriting recognition and post-processing
+
+### Notifications & Realtime
+ - [ ] Implement backend email notification service for events (new submissions, grades)
+ - [ ] Implement real-time updates via WebSocket for live grading/status
+
+### Security, Testing & ML Ops
+ - [ ] Create tests to verify Row Level Security (RLS) policies
+ - [ ] Implement AI feedback ingestion pipeline (anonymize data, store feedback)
+
+### Export & Reporting
+ - [ ] Implement Google Sheets export and CSV/PDF reports for grades
+
+### Small additions / housekeeping
+ - [ ] Create file download/retrieval endpoints with access control
+ - [ ] Add file type validation and virus scanning pipeline
 - [ ] Add bulk actions for grading
 - [ ] Implement search and filter for classrooms/assignments
 - [ ] Create export grades functionality (CSV, Google Sheets)
